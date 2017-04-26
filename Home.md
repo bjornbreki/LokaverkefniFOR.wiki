@@ -1,6 +1,5 @@
 # Lokaverkefni  
 Róbert Atli Svavarsson
- 
 Björn Breki Magnússon
 
 ## 04.04.2017 - Fyrsta commit
